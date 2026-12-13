@@ -27,6 +27,8 @@ export default function Impressum() {
 <br />
             E-Mail: <span className="todo">habipekinci79@gmail.com</span>
           </p>
+          <h2>Umsatzsteuer-ID</h2>
+          <p>Umsatzsteuer-Identifikationsnummer gemäß § 27 a UStG: DE253229761</p>
           <h2>Verbraucherstreitbeilegung</h2>
           <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
         </div>
