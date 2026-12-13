@@ -129,7 +129,10 @@ export default function Home() {
 
       <section className="band" id="speisekarte">
         <div className="wrap">
-          <div className="menu-head"><h2>Speisekarte</h2></div>
+          <div className="menu-head">
+            <h2>Speisekarte</h2>
+            <WhatsAppButton label="Per WhatsApp bestellen" />
+          </div>
           <Menu />
         </div>
       </section>
