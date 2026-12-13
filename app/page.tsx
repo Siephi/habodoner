@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { HOURS, SITE, whatsappUrl } from "@/lib/site";
+import { CATEGORIES, MENU } from "@/data/menu";
 
 const PERKS = [
   {
@@ -66,6 +67,18 @@ const jsonLd = {
     addressLocality: "Hemsbach",
     addressCountry: "DE",
   },
+  hasMenu: {
+    "@type": "Menu",
+    hasMenuSection: CATEGORIES.map((c) => ({
+      "@type": "MenuSection",
+      name: c,
+      hasMenuItem: MENU.filter((d) => d.category === c).map((d) => ({
+        "@type": "MenuItem",
+        name: d.name,
+        offers: { "@type": "Offer", price: d.price.toFixed(2), priceCurrency: "EUR" },
+      })),
+    })),
+  },
 };
 
 export default function Home() {
@@ -116,7 +129,10 @@ export default function Home() {
 
       <section className="band" id="speisekarte">
         <div className="wrap">
-          <div className="menu-head"><h2>Speisekarte</h2></div>
+          <div className="menu-head">
+            <h2>Speisekarte</h2>
+            <WhatsAppButton label="Per WhatsApp bestellen" />
+          </div>
           <Menu />
         </div>
       </section>

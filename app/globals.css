@@ -72,12 +72,26 @@ nav ul a:hover{background:var(--yellow);color:var(--night)}
 .tabs button{flex:none;scroll-snap-align:start;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:500 16px Rubik,sans-serif;cursor:pointer}
 .tabs button:hover{border-color:var(--yellow2)}
 .tabs button[aria-selected=true]{background:var(--green);border-color:var(--yellow);color:#fff}
+.menu .tabs{position:sticky;top:var(--nav-h,72px);z-index:5;background:var(--bg);scrollbar-width:none;padding-bottom:10px}
+.menu .tabs::-webkit-scrollbar{display:none}
+.menu-track{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;transition:height .25s ease}
+.menu-track::-webkit-scrollbar{display:none}
+.menu-panel{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;padding:0 4px 24px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:18px;perspective:900px}
 .item{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--yellow);border-radius:18px;padding:20px;transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .2s;will-change:transform}
 .item:hover{box-shadow:0 18px 40px #0a6b3526}
 .item .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .item .price{font-family:Anton,sans-serif;font-size:24px;color:var(--accent);white-space:nowrap}
 .item p{margin:8px 0 0;color:var(--soft)}
+.item h4{margin:0;font:700 18px/1.25 Rubik,sans-serif;min-width:0;overflow-wrap:anywhere}
+.item .num{display:block;font:500 13px Rubik,sans-serif;color:var(--soft);letter-spacing:.06em;margin-bottom:2px}
+.item p.allergens{font-size:12px;margin-top:6px;opacity:.85}
+.menu-cta{margin-top:24px}
+.menu-notes{margin-top:12px;color:var(--soft);font-size:14px}
+.menu-notes p{margin:4px 0}
+.menu-legend{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.menu-legend h3{margin-bottom:8px}
+.menu-legend p{margin:0;color:var(--soft)}
 .tag{display:inline-block;margin-top:12px;font-size:13px;padding:3px 10px;border-radius:999px;background:var(--yellow);color:var(--night)}
 .note{font-size:13px;color:var(--soft);margin-top:14px}
 
@@ -123,7 +137,7 @@ footer a{margin-left:16px;color:var(--yellow)}
   nav ul a{padding:0 10px}
 }
 @media(max-width:480px){.perks{grid-template-columns:minmax(0,1fr)}.fig{height:360px}.stripes{height:12px}}
-@media(prefers-reduced-motion:reduce){.cube{animation:none;transform:rotateX(-18deg) rotateY(-30deg)}.item,.perk{transition:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.cube{animation:none;transform:rotateX(-18deg) rotateY(-30deg)}.item,.perk,.menu-track{transition:none}html{scroll-behavior:auto}}
 
 /* Rechtliche Seiten */
 .legal{max-width:760px;margin:0 auto}

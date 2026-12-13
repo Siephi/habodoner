@@ -8,7 +8,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "HABO Döner & Pizza Hemsbach",
   description:
-    "HABO Döner & Pizza in Hemsbach – frischer Döner, Dürüm, Pizza und Lahmacun. Bachgasse 75, 69502 Hemsbach. Bestellung per WhatsApp, Abholung und Lieferung.",
+    "HABO Döner & Pizza in Hemsbach – Speisekarte mit Pizza, Nudeln, Döner, Dürüm, Lahmacun, Pide, Salaten und Schnitzel. Bachgasse 75, 69502 Hemsbach. Bestellung per WhatsApp, Abholung und Lieferung.",
   openGraph: {
     title: "HABO Döner & Pizza Hemsbach",
     description: "Frischer Döner, Dürüm und Pizza in der Bachgasse 75 – jetzt per WhatsApp bestellen.",
