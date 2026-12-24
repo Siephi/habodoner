@@ -10,6 +10,13 @@ const nextConfig = {
         destination: "https://wa.me/c/4915141508371",
         permanent: false,
       },
+      {
+        // Alle anderen Seiten von habodöner.de führen zur Bestellseite im Siephi-Bestellsystem.
+        // Vorübergehend (307), damit Browser die Weiterleitung nicht dauerhaft speichern.
+        source: "/:path*",
+        destination: "https://food.siephi.de/lieferhabo",
+        permanent: false,
+      },
     ];
   },
 };
